@@ -150,11 +150,11 @@ cv:
         highlights:
           - "基于 MGPBD 算法开发 Houdini HDK 肌肉解算节点(CUDA)。在与 Vellum 同等动画质量下,实现 4-10 倍加速。"
       - company: 米哈游 (miHoYo)
-        position: 实习生
+        position: 逆熵-AI布料算法研究员
         start_date: 2026-09
         end_date: present
         highlights:
-          - "研究方向：游戏 AI 物理，聚焦神经布料仿真。"
+          - "研究方向：神经-数值混合布料仿真。"
 
     荣誉奖项:
       - label: "北京航空航天大学十佳研究生候选人"
