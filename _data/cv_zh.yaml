@@ -6,7 +6,7 @@ cv:
   website: "https://chunleili.github.io/"
   sections:
     个人简介:
-      - "2021 年起在北京航空航天大学虚拟现实实验室攻读博士学位,师从赵沁平教授、高阳教授与李帅教授,研究方向为计算机图形学中的物理仿真。曾在伦敦大学学院(UCL)访学,师从王鹤教授,预计 2026 年 12 月毕业。研究兴趣:数值方法、物理仿真、基于物理的动画、强化学习、计算机图形学、AI4S、偏微分方程。 **个人主页:[https://chunleili.github.io/](https://chunleili.github.io/)**。"
+      - "北京朝阳人，1996 年生。自 2021 年起在北京航空航天大学虚拟现实实验室攻读博士学位，预计 2027 年春毕业。师从赵沁平院士、高阳教授与李帅教授，主要研究计算机图形学中的物理仿真。曾在伦敦大学学院（UCL）访学，师从王鹤教授。研究兴趣包括数值方法、物理仿真、基于物理的动画、强化学习、计算机图形学、AI4S 和偏微分方程。 **个人主页 [https://chunleili.github.io/](https://chunleili.github.io/)**"
     教育经历:
       - institution: "伦敦大学学院(UCL)"
         area: "计算机科学"
@@ -17,8 +17,7 @@ cv:
       - institution: "北京航空航天大学"
         area: "计算机科学"
         degree: "博士"
-        start_date: "2021-09"
-        end_date: "2026-12"
+        date: "2021年9月 – 2027年春"
         highlights: []
       - institution: "北京航空航天大学"
         area: "动力工程及工程热物理"
